@@ -1,0 +1,699 @@
+/* All Common CSS Start */
+*{
+    margin:0;
+    padding:0;
+}
+/* All Common CSS End */
+.main {
+    width: 754px;
+    height: 754px;
+    margin: 50px auto;
+    background: rgb(247, 140, 140);
+    border: 2px solid black;
+    position: relative;
+    
+}
+.center {
+    width: 150px;
+    height: 150px;
+    background: teal;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 300px;
+   z-index: 1;
+
+}
+.leftone {
+    width: 302px;
+    height: 302px;
+    background: rgb(201, 26, 26);
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.onea {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 0px;
+    left: 300px;
+}
+.oneb {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 50px;
+    left: 300px;
+}
+.onec {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    left: 300px;
+}
+.oned {
+   width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 150px;
+    left: 300px;
+}
+.onee {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 200px;
+    left: 300px;
+}
+.onef {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 250px;
+    left: 300px;
+}
+.twoa {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 0px;
+    left: 350px;
+}
+.twob {
+    width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 50px;
+    left: 350px;
+}
+.twoc {
+    width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    left: 350px;
+}
+.twod {
+   width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 150px;
+    left: 350px;
+}
+.twoe {
+    width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 200px;
+    left: 350px;
+}
+.twof {
+    width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 250px;
+    left: 350px;
+}
+.threea {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 0px;
+    left: 400px;
+}
+.threeb {
+    width: 48px;
+    height: 48px;
+    background: blue;
+    border: 2px solid black;
+    position: absolute;
+    top: 50px;
+    left: 400px;
+}
+.threec {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    left: 400px;
+}
+.threed {
+   width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 150px;
+    left: 400px;
+}
+.threee {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 200px;
+    left: 400px;
+}
+.threef {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 250px;
+    left: 400px;
+}
+
+
+.rightone {
+    width: 302px;
+    height: 302px;
+    background: rgb(201, 26, 26);
+    position: absolute;
+    top: 0px;
+    right: 0px;
+
+}
+.la {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 0px;
+}
+.lb {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 50px;
+}
+.lc {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 100px;
+}
+.ld {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 150px;
+}.le {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 200px;
+}.lf {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    left: 250px;
+}
+.lai {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 0px;
+}
+.laii {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 50px;
+}
+.laiii {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 100px;
+}
+.laiv {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 150px;
+}.lav {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 200px;
+}.lavi {
+    width: 48px;
+    height: 48px;
+    background: yellow;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    left: 250px;
+}
+.lbi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 0px;
+}
+.lbii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 50px;
+}
+.lbiii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 100px;
+}
+.lbiv {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 150px;
+}.lbv {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 200px;
+}.lbvi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    left: 250px;
+}
+
+.onei {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 0px;
+    left: 300px;
+}
+.oneii {
+    width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 50px;
+    left: 300px;
+}
+.oneiii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 100px;
+    left: 300px;
+}
+.oneiv {
+   width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 150px;
+    left: 300px;
+}
+.onev {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 200px;
+    left: 300px;
+}
+.onevi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 250px;
+    left: 300px;
+}
+.twoi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 0px;
+    left: 350px;
+}
+.twoii {
+    width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 50px;
+    left: 350px;
+}
+.twoiii {
+    width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 100px;
+    left: 350px;
+}
+.twoiv {
+   width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 150px;
+    left: 350px;
+}
+.twov {
+    width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 200px;
+    left: 350px;
+}
+.twovi {
+    width: 48px;
+    height: 48px;
+    background: green;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 250px;
+    left: 350px;
+}
+.threei {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 0px;
+    left: 400px;
+}
+.threeii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 50px;
+    left: 400px;
+}
+.threeiii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 100px;
+    left: 400px;
+}
+.threeiv {
+   width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 150px;
+    left: 400px;
+}
+.threev {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 200px;
+    left: 400px;
+}
+.threevi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    bottom: 250px;
+    left: 400px;
+}
+.righttwo {
+    width: 302px;
+    height: 302px;
+    background: rgb(201, 26, 26);
+    position: absolute;
+    top: 452px;
+    right: 0px;
+    z-index: 100;
+}
+.lla {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 0px;
+}
+.llb {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 50px;
+}
+.llc {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 100px;
+}
+.lld {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 150px;
+}.lle {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 200px;
+}.llf {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 300px;
+    right: 250px;
+}
+.llai {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 0px;
+}
+.llaii {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 50px;
+}
+.llaiii {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 100px;
+}
+.llaiv {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 150px;
+}.llav {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 200px;
+}.llavi {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 350px;
+    right: 250px;
+}
+.llbi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 0px;
+}
+.llbii {
+    width: 48px;
+    height: 48px;
+    background: red;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 50px;
+}
+.llbiii {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 100px;
+}
+.llbiv {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 150px;
+}.llbv {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 200px;
+}.llbvi {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border: 2px solid black;
+    position: absolute;
+    top: 400px;
+    right: 250px;
+}
+.lefttwo {
+    width: 302px;
+    height: 302px;
+    background: rgb(201, 26, 26);
+    position: absolute;
+    top: 452px;
+    left: 0px;
+}
